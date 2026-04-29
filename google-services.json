@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "421697274029",
+    "project_id": "agua-cidada",
+    "storage_bucket": "agua-cidada.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421697274029:android:9d658191a5761b42a38624",
+        "android_client_info": {
+          "package_name": "com.hildo.aguacidada"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVSngC_QMxE65y8ukH590GR_F5L1GjCIg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
